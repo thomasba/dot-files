@@ -6,7 +6,7 @@ echo -ne       "\e[2m   2: Dim           \e[0m"
 echo -ne       "\e[3m   3: Italic        \e[0m"
 echo -ne       "\e[4m   4: Underlined    \e[0m"
 echo
-echo -ne       "\e[5m   5: Blink         \e[0m"
+echo -ne       "\e[5m   5: Blink         \e[25m\e[0m"
 echo -ne       "\e[6m   6: Overline      \e[0m"
 echo -ne       "\e[7m   7: Invert        \e[0m"
 echo -ne       "   8: Invert        "
